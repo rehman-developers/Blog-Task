@@ -1,0 +1,8 @@
+# ignore env and credentials
+.env
+conn.php
+
+# system / deps
+.DS_Store
+/node_modules/
+/vendor/

@@ -1,0 +1,7 @@
+{
+    "require": {
+        "google/apiclient": "^2.15.0",
+        "guzzlehttp/guzzle": "^7.0",
+        "google/auth": "^1.37" 
+    }
+}
